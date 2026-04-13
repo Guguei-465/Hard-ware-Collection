@@ -33,13 +33,13 @@ function Navbar() {
         type="button"
         data-bs-toggle="collapse"
         data-bs-target="#navbarNav"
-      >import 'bootstrap/dist/css/bootstrap.min.css';
+      > 
         <span className="navbar-toggler-icon"></span>
       </button>
 
       <div className="collapse navbar-collapse" id="navbarNav">
         <ul className="navbar-nav ms-auto">
-import 'bootstrap/dist/css/bootstrap.min.css';
+ 
           {/* Always visible */}
           <li className="nav-item">
             <NavLink to="/" className="nav-link">
