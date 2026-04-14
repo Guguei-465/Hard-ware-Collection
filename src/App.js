@@ -7,6 +7,8 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Signup from './Component/Signup';
 import Signin from './Component/Signin';
 import GetHardware from './Component/GetHardware';
+
+
 import AddHardware from './Component/AddHardware';
 import MpesaPayment from './Component/MpesaPayment';
 import Navbar from './Component/Navbar.jsx';
